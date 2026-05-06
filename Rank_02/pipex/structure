@@ -1,0 +1,79 @@
+Collecting workspace information# Pipex Project Structure Analysis
+
+Looking at your current pipex project structure, there are several things that look good but also some issues that need to be fixed.
+
+## Current Structure
+
+You have a good organization with separate directories:
+- includes for header files
+- libft for your library functions
+- srcs for your source code
+
+This is a standard and clean structure. Your Makefile is also well organized.
+
+## Issues to Fix
+
+1. **File Naming Inconsistency**: 
+   The Makefile lists `pipex.c` but I see you have a main.c in your srcs directory.
+
+2. **Incomplete Function Implementations**:
+   Most of your source files only have function declarations without implementations.
+
+3. **Logic Error in main.c**:
+   ```c
+   if (argc != 4)
+       error_exit("use ./pipex file1 cmd1 cmd2 file2", ERR_ARGS);
+   if (argc != 5)
+       error_exit("", ERR_ARGS);
+   ```
+   This will always exit with an error because argc cannot be both 4 and 5. You should check for `argc == 5` for the standard format.
+
+4. **Error in error_handling.c**:
+   ```c
+   const char *errorstr;
+   // ... later code uses errorstr without initializing it
+   if (errorstr == ERR_ARGS) // errorstr is uninitialized
+   ```
+   Also, calling `strlen` without proper initialization will cause crashes.
+
+5. **Function Signature Mismatch**:
+   `cleanup_resources()` is called without arguments but defined with parameters.
+
+## Recommended Structure
+
+For a complete pipex implementation, you should have:
+
+1. **Command Parsing**:
+   - Parse the command-line arguments
+   - Split the commands and handle paths
+
+2. **Pipe and Process Management**:
+   - Create the necessary pipes
+   - Fork child processes
+   - Set up redirections (input/output)
+
+3. **Command Execution**:
+   - Search for command in PATH
+   - Execute with execve
+
+4. **Error Handling**:
+   - Handle file open errors
+   - Handle pipe/fork errors
+   - Handle command execution errors
+
+5. **Resource Cleanup**:
+   - Close unused file descriptors
+   - Free allocated memory
+
+## Next Steps
+
+1. Fix the issues mentioned above
+2. Complete the function implementations in:
+   - `process.c` (fork, exec, waitpid)
+   - `pipe_utils.c` (pipe, dup2)
+   - `file_utils.c` (open, close)
+   - `error_handling.c` (error management)
+
+3. Create a proper `pipex.c` file or rename main.c to match your Makefile
+
+A complete pipex should handle pipex infile cmd1 cmd2 outfile` by executing the equivalent of shell command: `< infile cmd1 | cmd2 > outfile`.

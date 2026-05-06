@@ -1,0 +1,13 @@
+fractol/
+├── includes/
+│   ├── fractol.h
+│   └── keys.h
+└── srcs/
+    ├── init.c
+    ├── mandelbrot.c
+    ├── julia.c
+    └── main.c
+
+	find . -type f \( -name "*.c" -o -name "*.h" \) ! -path "./minilibx-linux/*" -exec norminette {} \;
+
+	find srcs includes -type f \( -name "*.c" -o -name "*.h" \) -exec norminette {} \;

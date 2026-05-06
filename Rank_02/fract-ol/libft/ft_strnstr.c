@@ -1,0 +1,53 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        ::::::::            */
+/*   ft_strnstr.c                                       :+:    :+:            */
+/*                                                     +:+                    */
+/*   By: kdavet <kdavet@student.codam.nl>             +#+                     */
+/*                                                   +#+                      */
+/*   Created: 2024/10/07 14:03:14 by kdavet        #+#    #+#                 */
+/*   Updated: 2024/12/15 17:37:12 by kdavet        ########   odam.nl         */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
+
+char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
+{
+	size_t	i;
+	size_t	j;
+
+	i = 0;
+	j = 0;
+	if (needle[0] == 0)
+		return ((char *) haystack);
+	while (haystack[i] && i < len)
+	{
+		while (haystack[i + j] == needle[j] && haystack[i + j] && i + j < len)
+		{
+			j++;
+			if (needle[j] == 0)
+				return ((char *) haystack + i);
+		}
+		i++;
+		j = 0;
+	}
+	return (0);
+}
+
+// int main()
+// {
+// 	const char *largestr = "Foo Bar Baz";
+// 	const char *smallstr = "Baz";
+// 	char *ptr;
+// 	ptr = ft_strnstr(largestr, smallstr, 12);
+// 	if (ptr != NULL)
+// 	{
+// 		printf("Found: %s\n", ptr);
+// 	}
+// 	else
+// 	{
+// 		printf("Not found.\n");
+// 	}
+// 	return (0);
+// }
