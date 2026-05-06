@@ -9,7 +9,7 @@ Key Concepts: Memory management (stack vs heap), file descriptors, data structur
 Environment: Unix/Linux.
 
 🚀 Featured Projects
-### [Libft](https://github.com/kehan8/Codam_42/tree/main/Rank_00/libft)
+### [libft](https://github.com/kehan8/Codam_42/tree/main/Rank_00/libft)
 My own implementation of standard C library functions. This project served as the foundation for all subsequent projects, teaching me how basic functions work under the hood.
 
 ### [get_next_line](https://github.com/kehan8/Codam_42/tree/main/Rank_01/get_next_line)
@@ -18,16 +18,16 @@ A function that returns a line read from a file descriptor. This project introdu
 ### [ft_printf](https://github.com/kehan8/Codam_42/tree/main/Rank_01/ft_printf)
 A custom implementation of the printf function. This project was an exercise in variadic arguments and complex string formatting.
 
-### [Fract-ol](https://github.com/kehan8/Codam_42/tree/main/Rank_02/fract-ol)
+### [fract-ol](https://github.com/kehan8/Codam_42/tree/main/Rank_02/fract-ol)
 A graphics project for rendering fractals (Mandelbrot/Julia) using the MiniLibX. Focused on mathematical precision and real-time image processing.
 
-### [Pipex](https://github.com/kehan8/Codam_42/tree/main/Rank_02/pipex)
+### [pipex](https://github.com/kehan8/Codam_42/tree/main/Rank_02/pipex)
 An implementation of the Unix pipe mechanism. Focused on process handling (fork, execve), file descriptors, and inter-process communication.
 
-### [Push_swap](https://github.com/kehan8/Codam_42/tree/main/Rank_02/push_swap)
+### [push_swap](https://github.com/kehan8/Codam_42/tree/main/Rank_02/push_swap)
 A complex sorting algorithm project. Focused on algorithmic efficiency and data structures (stacks) to find the smallest set of instructions for sorting.
 
-### [Piscine](https://github.com/kehan8/Codam_42/tree/main/Rank_Piscine)
+### [piscine](https://github.com/kehan8/Codam_42/tree/main/Rank_Piscine)
 The intensive 4-week selection period covering the fundamentals of C, shell scripting, and logic under high pressure.
 
 C00 & C01: Progression from basic C syntax to advanced concepts like pointers and memory manipulation.
