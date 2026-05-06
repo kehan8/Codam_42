@@ -9,44 +9,27 @@ Key Concepts: Memory management (stack vs heap), file descriptors, data structur
 Environment: Unix/Linux.
 
 🚀 Featured Projects
-Libft
+### [Libft](https://github.com/kehan8/Codam_42/tree/main/Rank_00/libft)
 My own implementation of standard C library functions. This project served as the foundation for all subsequent projects, teaching me how basic functions work under the hood.
 
-get_next_line
+### [get_next_line](https://github.com/kehan8/Codam_42/tree/main/Rank_01/get_next_line)
 A function that returns a line read from a file descriptor. This project introduced the concept of static variables and efficient buffer management.
 
-ft_printf
+### [ft_printf](https://github.com/kehan8/Codam_42/tree/main/Rank_01/ft_printf)
 A custom implementation of the printf function. This project was an exercise in variadic arguments and complex string formatting.
 
-Fract-ol
-Een grafisch project waarbij ik fractals (zoals de Mandelbrot- en Julia-set) heb gerenderd met de MiniLibX.
+### [Fract-ol](https://github.com/kehan8/Codam_42/tree/main/Rank_02/fract-ol)
+A graphics project for rendering fractals (Mandelbrot/Julia) using the MiniLibX. Focused on mathematical precision and real-time image processing.
 
-Focus: Wiskundige berekeningen, grafische rendering en user input (zoomen, bewegen).
+### [Pipex](https://github.com/kehan8/Codam_42/tree/main/Rank_02/pipex)
+An implementation of the Unix pipe mechanism. Focused on process handling (fork, execve), file descriptors, and inter-process communication.
 
-Skill: Werken met complexe getallen en optimalisatie van loops voor vloeiende beelden.
+### [Push_swap](https://github.com/kehan8/Codam_42/tree/main/Rank_02/push_swap)
+A complex sorting algorithm project. Focused on algorithmic efficiency and data structures (stacks) to find the smallest set of instructions for sorting.
 
-Pipex
-Een project dat het gedrag van de shell-pipe (|) nabootst.
+### [Piscine](https://github.com/kehan8/Codam_42/tree/main/Rank_Piscine)
+The intensive 4-week selection period covering the fundamentals of C, shell scripting, and logic under high pressure.
 
-Focus: Unix-mechanismen zoals pipes, forks, en execve.
+C00 & C01: Progression from basic C syntax to advanced concepts like pointers and memory manipulation.
 
-Skill: Procesbeheer en foutafhandeling binnen een systeemomgeving.
-
-Push_swap
-Een sorteeralgoritme-project waarbij data op een stack gesorteerd moet worden met een beperkt aantal commando's.
-
-Focus: Algoritmische efficiëntie (Big O notation) en sorteerstrategieën.
-
-Skill: Het schrijven van een efficiënt algoritme om de kleinst mogelijke set instructies te vinden.
-
-Piscine
-De intensieve selectieperiode van 4 weken waarin ik de basis van C, shell-scripting en logica heb geleerd onder hoge druk.
-
-Focus: Probleemoplossend vermogen, Shell (Bash) en de fundamenten van C.
-
-📈 Skills Gained
-Writing clean, efficient code following strict formatting rules (The Norm).
-
-Debugging with Valgrind to ensure zero memory leaks.
-
-Building robust software from scratch without external dependencies.
+Rush Projects: Collaborative weekend projects solving complex problems in a team under tight deadlines.
